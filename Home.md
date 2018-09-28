@@ -33,4 +33,4 @@
 	``private String btechPercentage;``
 
 ``public class TargetNodeProperty :``
-	private String profileId;``
+	``private String profileId;``
