@@ -8,5 +8,6 @@
 	private Integer durationFrom;
 	private Integer durationTo;
 	private String certificationURL;
-}```
+}
+```
 
