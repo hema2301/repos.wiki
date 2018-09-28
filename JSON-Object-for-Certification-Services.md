@@ -1,7 +1,7 @@
 **Certification Services**
 ```
 Index:
-      {
+{
         private String profileId;
 	private String certificationName;
 	private String certificationAuthority;
