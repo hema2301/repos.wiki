@@ -32,5 +32,5 @@ SourceNodeProperty:
 	private String higherPercentage;
 	private String btechPercentage;
 
-public class TargetNodeProperty :
+public class TargetNodeProperty:
 	private String profileId;
