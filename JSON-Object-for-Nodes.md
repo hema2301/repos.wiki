@@ -10,7 +10,6 @@
 **Skill Node**
 ```
 {
-	
 	private Long id;	   
 	private String name;
 	private String type;
@@ -18,8 +17,7 @@
 ```
 **User Node**
 ```
-{
-       
+{       
 	private String  profileId;
 	private String name;
 }
