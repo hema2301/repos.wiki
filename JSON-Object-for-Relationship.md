@@ -18,3 +18,13 @@
 	CityNode city;
 }
 ```
+**CertifiedIn Relationship**
+```
+{
+	private String name;
+	@StartNode
+	UserNode user;
+	@EndNode
+	ProjectNode projectNode;
+}
+```
