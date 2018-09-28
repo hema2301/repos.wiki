@@ -28,3 +28,13 @@
 	ProjectNode projectNode;
 }
 ```
+**WorkedIn Relationship**
+```
+{
+	private String name;
+	@StartNode
+	UserNode user;
+	@EndNode
+	ProjectNode projectNode;
+}
+```
