@@ -8,3 +8,13 @@
 	SkillNode skill;
 }
 ```
+**LivesIn Relationship**
+```
+{
+	private String name;
+	@StartNode
+	UserNode user;
+	@EndNode
+	CityNode city;
+}
+```
