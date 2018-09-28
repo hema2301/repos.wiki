@@ -1,9 +1,9 @@
-``**Academic Service**
+```**Academic Service**```
 
-Index:
-        private String profileId;
-	private String education;
-	private String course;
+```Index:```
+       ``` private String profileId;```
+	``private String education;``
+	``private String course;``
 	private String specialisation;
 	private String universityInstitute;
 	private Integer passingYear;
