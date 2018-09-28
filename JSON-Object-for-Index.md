@@ -40,3 +40,50 @@
 	private String gitHubUrl;
 }
 ```
+**Project Index**
+```
+{
+        private String profileId;
+	private String projectTitle;
+	private String client;
+	private String projectStatus;
+	private Integer duration;
+	private String projectDetails;
+	private Integer projectMembers;
+	private String role;
+	private String projectLocation;
+	private String projectAt;
+	private Integer teamSize;
+	private String skills;
+	private String projectURL;
+}
+```
+**Qualification Index**
+```
+{
+	private String profileId;
+	private String education;
+	private String course;
+	private String specialisation;
+	private String universityInstitute;
+	private Integer passingYear;
+	private String gradingSystem;
+	private String higherSecondary;
+	private Integer highDuration;
+	private String highLocation;
+	private String seniorSecondary;
+	private Integer senDuration;
+	private String senLocation;
+}
+```
+**Skills Index**
+```
+{
+	private String iTSkills;
+	private String version;
+	private String level;
+	private String lastUsed;
+        private String profileId;
+
+}
+```
