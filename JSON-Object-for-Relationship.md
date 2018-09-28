@@ -38,3 +38,13 @@
 	ProjectNode projectNode;
 }
 ```
+**Holds Rlationship**
+```
+{
+	private String name;
+	@StartNode
+	UserNode user;
+	@EndNode
+	AcademicNode academicNode;
+}
+```
