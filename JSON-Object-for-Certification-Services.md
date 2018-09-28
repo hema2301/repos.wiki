@@ -1,18 +1,14 @@
+**Certification Services**
+```
 Index:
       {
         private String profileId;
-	private String education;
-	private String course;
-	private String specialisation;
-	private String universityInstitute;
-	private Integer passingYear;
-	private String gradingSystem;
-	private String higherSecondary;
-	private Integer highDuration;
-	private String highLocation;
-	private String seniorSecondary;
-	private Integer senDuration;
-	private String senLocation;
+	private String certificationName;
+	private String certificationAuthority;
+	private String licenseNumber;
+	private Integer durationFrom;
+	private Integer durationTo;
+	private String certificationURL;
 }
 
 
@@ -22,8 +18,8 @@ Indexer:
 	private SourceNodeProperty sourceNodeProperty;
 	private String targetNodeType;
 	private TargetNodeProperty targetNodeProperty;
-	private String relationshipName;
 	private RelationshipProperty relationshipProperty;
+	private String relationshipName;
 }
 
 RelationshipProperty:
@@ -31,12 +27,11 @@ RelationshipProperty:
         private String relationshipName;
 }
 
-
 SourceNodeProperty:
 {
-	private String secondaryPercentage;
-	private String higherPercentage;
-	private String btechPercentage;
+	private String certificateName;
+        private String certificateLicenseNumber;
+
 } 
 
 
@@ -44,3 +39,4 @@ public class TargetNodeProperty:
 {
 	private String profileId;
 }
+```
