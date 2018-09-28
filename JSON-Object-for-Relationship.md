@@ -38,7 +38,7 @@
 	ProjectNode projectNode;
 }
 ```
-**Holds Rlationship**
+**Holds Relationship**
 ```
 {
 	private String name;
