@@ -2,10 +2,10 @@
 ```
 Index:
 {
-                private String profileId;
-		private String city;
-		private String state;
-		private String country;
+        private String profileId;
+	private String city;
+	private String state;
+	private String country;
 }
 
 
