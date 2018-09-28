@@ -1,7 +1,7 @@
 **Location Services**
 ```
 Index:
-      {
+{
                 private String profileId;
 		private String city;
 		private String state;
